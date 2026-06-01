@@ -1,0 +1,8 @@
+# SDLC-Kit runtime state (do not commit machine-local state)
+.sdlc/state.json
+/tmp/agentmemory.log
+# Memory store (local DB) — keep out of VCS
+*.agentmemory.db
+.agentmemory/
+# Secrets
+.env
